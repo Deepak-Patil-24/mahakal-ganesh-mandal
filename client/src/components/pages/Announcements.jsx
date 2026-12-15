@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from "react";
-import { FaBullhorn, FaCalendar, FaTag, FaEye } from "react-icons/fa";
+import { FaBullhorn, FaCalendar, FaEye } from "react-icons/fa";
 import api from "../../utils/api";
 import "./Pages.css";
 
