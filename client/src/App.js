@@ -24,7 +24,7 @@ import Announcements from "./components/pages/Announcements";
 import Volunteers from "./components/pages/Volunteers";
 import LostFound from "./components/pages/LostFound";
 import VisitorInfo from "./components/pages/VisitorInfo";
-import Contact from "./components/pages/Contact";
+import Contact from "./components/pages/
 import AdminLogin from "./components/pages/AdminLogin";
 
 // Admin
